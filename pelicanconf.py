@@ -1,11 +1,9 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*- #
-from __future__ import unicode_literals
-
-AUTHOR = u'Jean Guegant'
-SITENAME = u"Jean Guegant's Blog"
+AUTHOR = 'Jean Guegant'
+SITENAME = "Jean Guegant's Blog"
 SITETITLE = AUTHOR
-SITESUBTITLE = u'My various personal activities and stories. My passions, my sports, my family, my friends and my fooes.'
+SITESUBTITLE = 'My various personal activities and stories. My passions, my sports, my family, my friends and my fooes.'
 SITEURL = 'http://localhost:8000'
 SITELOGO = SITEURL + '/images/myself.png'
 
@@ -13,7 +11,7 @@ PATH = 'content'
 
 TIMEZONE = 'Europe/Paris'
 
-DEFAULT_LANG = u'en'
+DEFAULT_LANG = 'en'
 
 # Feed generation is usually not desired when developing
 FEED_ALL_ATOM = None
