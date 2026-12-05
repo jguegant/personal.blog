@@ -20,9 +20,9 @@ TRANSLATION_FEED_ATOM = None
 AUTHOR_FEED_ATOM = None
 AUTHOR_FEED_RSS = None
 
-# Blogroll
+# Blogroll (shown in the left sidebar menu)
 LINKS = (
-#            ('Technical/Professional Blog', 'http://jguegant.github.io/blogs/tech/'),
+        ('Technical/Professional Blog', 'https://jguegant.github.io/blogs/tech/'),
         )
 
 # Menu
@@ -30,8 +30,7 @@ USE_FOLDER_AS_CATEGORY = True
 MAIN_MENU = True
 MENUITEMS = (('Archives', SITEURL + '/archives.html'),
              ('Categories', SITEURL + '/categories.html'),
-             ('Tags', SITEURL + '/tags.html'),
-             ('Technical/Professional Blog', 'https://jguegant.github.io/blogs/tech/'),)
+             ('Tags', SITEURL + '/tags.html'),)
 
 DEFAULT_PAGINATION = 10
 
