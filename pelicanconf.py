@@ -31,7 +31,7 @@ MAIN_MENU = True
 MENUITEMS = (('Archives', SITEURL + '/archives.html'),
              ('Categories', SITEURL + '/categories.html'),
              ('Tags', SITEURL + '/tags.html'),
-             ('Technical/Professional Blog', 'http://jguegant.github.io/blogs/tech/'),)
+             ('Technical/Professional Blog', 'https://jguegant.github.io/blogs/tech/'),)
 
 DEFAULT_PAGINATION = 10
 
@@ -40,6 +40,27 @@ DEFAULT_PAGINATION = 10
 
 # THEME
 THEME = "../Flex"
+
+# Plugins are installed from PyPI as namespace plugins
+# (pelican-sitemap), see ../dependencies.sh.
+PLUGINS = ['sitemap']
+
+SITEMAP = {
+    'format': 'xml',
+    'priorities': {
+        'articles': 0.6,
+        'indexes': 0.6,
+        'pages': 0.5
+    },
+    'changefreqs': {
+        'articles': 'monthly',
+        'indexes': 'daily',
+        'pages': 'monthly'
+    }
+}
+
+# Static folders.
+STATIC_PATHS = ['images',]
 
 # Copyright License.
 CC_LICENSE = {

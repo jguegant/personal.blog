@@ -9,7 +9,7 @@ import sys
 sys.path.append(os.curdir)
 from pelicanconf import *
 
-SITEURL = 'http://jguegant.github.io/blogs/personal'
+SITEURL = 'https://jguegant.github.io/blogs/personal'
 SITELOGO = SITEURL + '/images/myself.png'
 RELATIVE_URLS = False
 
@@ -27,7 +27,7 @@ DELETE_OUTPUT_DIRECTORY = True
 MENUITEMS = (('Archives', SITEURL + '/archives.html'),
              ('Categories', SITEURL + '/categories.html'),
              ('Tags', SITEURL + '/tags.html'),
-             ('Technical/Professional Blog', 'http://jguegant.github.io/blogs/tech/'),)
+             ('Technical/Professional Blog', 'https://jguegant.github.io/blogs/tech/'),)
 
 LINKS = (
 #            ('Technical/Professional Blog', 'http://jguegant.github.io/blogs/tech/'),
