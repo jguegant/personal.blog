@@ -23,7 +23,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.normpath(os.path.join(HERE, '..', '..', 'content', 'taiwan-trip', 'data'))
+DATA = os.path.normpath(os.path.join(HERE, '..', 'content', 'taiwan-trip', 'data'))
 RAW = os.path.join(DATA, 'raw')
 GEOJSON = os.path.join(DATA, 'geojson')
 NS = '{http://www.topografix.com/GPX/1/1}'
@@ -106,21 +106,32 @@ def tcx_stats(path):
 
 
 def fit_stats(path):
-    """True moving time from the FIT timer: session.total_timer_time is the
-    auto-pause-aware 'moving' time Garmin uses for its moving average."""
+    """Stats from the FIT file. Garmin's web 'avg moving speed' is the mean of the
+    per-second speed samples while moving (not distance/moving-time), so we compute
+    mean enhanced_speed over records faster than 3 km/h to match it."""
     if fitparse is None:
         return None
     f = fitparse.FitFile(path)
+    speeds = []
+    for m in f.get_messages(name='record'):
+        v = {fld.name: fld.value for fld in m.fields}
+        s = v.get('enhanced_speed') or v.get('speed')
+        if s is not None:
+            speeds.append(s * 3.6)
+    moving = [s for s in speeds if s > 3]
     for m in f.get_messages(name='session'):
         v = {fld.name: fld.value for fld in m.fields if fld.value is not None}
         dist = v.get('total_distance')
         timer = v.get('total_timer_time')
-        elapsed = v.get('total_elapsed_time')
         if dist and timer:
-            return {'moving_avg_kmh': round((dist / 1000) / (timer / 3600), 1),
+            return {'moving_avg_kmh': round(sum(moving) / len(moving), 1) if moving else None,
                     'moving_s': round(timer),
-                    'elapsed_s': round(elapsed) if elapsed else None,
+                    'elapsed_s': round(v.get('total_elapsed_time') or 0) or None,
                     'distance_km': round(dist / 1000, 1),
+                    'calories': v.get('total_calories'),
+                    'avg_hr': v.get('avg_heart_rate'),
+                    'max_hr': v.get('max_heart_rate'),
+                    'avg_cadence': v.get('avg_cadence'),
                     'max_kmh': round(v['max_speed'] * 3.6, 1) if v.get('max_speed') else None}
     return None
 

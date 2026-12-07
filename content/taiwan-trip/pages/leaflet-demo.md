@@ -23,6 +23,7 @@ days; each day is described in its own section below the map.
 </div>
 <div id="leaflet-map" class="bike-map" data-base="taiwan-trip/data/"></div>
 <div id="leaflet-day-stats" class="map-stats"></div>
+<div id="elevation-profile"></div>
 
 ## Trip summary
 

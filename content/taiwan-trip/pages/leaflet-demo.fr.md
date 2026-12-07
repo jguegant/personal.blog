@@ -26,6 +26,7 @@ dans sa propre section sous la carte.
 </div>
 <div id="leaflet-map" class="bike-map" data-base="taiwan-trip/data/"></div>
 <div id="leaflet-day-stats" class="map-stats"></div>
+<div id="elevation-profile"></div>
 
 ## Récapitulatif du voyage
 
