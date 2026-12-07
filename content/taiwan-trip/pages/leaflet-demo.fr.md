@@ -45,7 +45,7 @@ dans sa propre section sous la carte.
 
 Métro à travers Taipei le matin, puis vélo jusqu'à Gongliao.
 
-Enregistrements : [Fichier GPX](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · [Fichier TCX](taiwan-trip/data/raw/01-taipei-gongliao.tcx) · [Garmin](https://connect.garmin.com/app/activity/25170365217)
+Enregistrements : [Fichier GPX](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · [Fichier TCX](taiwan-trip/data/raw/01-taipei-gongliao.tcx) · [Garmin](https://connect.garmin.com/app/activity/25170365217) · [Fichier FIT](taiwan-trip/data/raw/01-taipei-gongliao.fit)
 
 <a id="day-2"></a>
 
@@ -53,7 +53,7 @@ Enregistrements : [Fichier GPX](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · 
 
 Longue étape côtière jusqu'à Luodong, puis train jusqu'à Hualien.
 
-Enregistrements : [Fichier GPX](taiwan-trip/data/raw/02-gongliao-luodong.gpx) · [Fichier TCX](taiwan-trip/data/raw/02-gongliao-luodong.tcx) · [Garmin](https://connect.garmin.com/app/activity/25181290060)
+Enregistrements : [Fichier GPX](taiwan-trip/data/raw/02-gongliao-luodong.gpx) · [Fichier TCX](taiwan-trip/data/raw/02-gongliao-luodong.tcx) · [Garmin](https://connect.garmin.com/app/activity/25181290060) · [Fichier FIT](taiwan-trip/data/raw/02-gongliao-luodong.fit)
 
 <a id="day-3"></a>
 
@@ -61,7 +61,7 @@ Enregistrements : [Fichier GPX](taiwan-trip/data/raw/02-gongliao-luodong.gpx) ·
 
 Étape le long de la côte est.
 
-Enregistrements : [Fichier GPX](taiwan-trip/data/raw/04-hualien-changbin.gpx) · [Fichier TCX](taiwan-trip/data/raw/04-hualien-changbin.tcx) · [Garmin](https://connect.garmin.com/app/activity/25193031300)
+Enregistrements : [Fichier GPX](taiwan-trip/data/raw/04-hualien-changbin.gpx) · [Fichier TCX](taiwan-trip/data/raw/04-hualien-changbin.tcx) · [Garmin](https://connect.garmin.com/app/activity/25193031300) · [Fichier FIT](taiwan-trip/data/raw/04-hualien-changbin.fit)
 
 <a id="day-4"></a>
 
@@ -69,7 +69,7 @@ Enregistrements : [Fichier GPX](taiwan-trip/data/raw/04-hualien-changbin.gpx) ·
 
 Dans les terres à travers la vallée du rift, train jusqu'à Zhiben, courte étape jusqu'aux sources chaudes.
 
-Enregistrements : [Fichier GPX 1](taiwan-trip/data/raw/05-changbin-yuli.gpx) · [Fichier TCX 1](taiwan-trip/data/raw/05-changbin-yuli.tcx) · [Fichier GPX 2](taiwan-trip/data/raw/07-zhiben-station-hotspring.gpx) · [Fichier TCX 2](taiwan-trip/data/raw/07-zhiben-station-hotspring.tcx) · [Garmin 1](https://connect.garmin.com/app/activity/25202358656) · [Garmin 2](https://connect.garmin.com/app/activity/25203631753)
+Enregistrements : [Fichier GPX 1](taiwan-trip/data/raw/05-changbin-yuli.gpx) · [Fichier TCX 1](taiwan-trip/data/raw/05-changbin-yuli.tcx) · [Fichier GPX 2](taiwan-trip/data/raw/07-zhiben-station-hotspring.gpx) · [Fichier TCX 2](taiwan-trip/data/raw/07-zhiben-station-hotspring.tcx) · [Garmin 1](https://connect.garmin.com/app/activity/25202358656) · [Garmin 2](https://connect.garmin.com/app/activity/25203631753) · [Fichier FIT 1](taiwan-trip/data/raw/05-changbin-yuli.fit) · [Fichier FIT 2](taiwan-trip/data/raw/07-zhiben-station-hotspring.fit)
 
 <a id="day-5"></a>
 
@@ -77,7 +77,7 @@ Enregistrements : [Fichier GPX 1](taiwan-trip/data/raw/05-changbin-yuli.gpx) · 
 
 Deuxième moitié sud jusqu'à Dawu, puis train jusqu'à Fangliao.
 
-Enregistrements : [Fichier GPX](taiwan-trip/data/raw/08-zhiben-dawu.gpx) · [Fichier TCX](taiwan-trip/data/raw/08-zhiben-dawu.tcx) · [Garmin](https://connect.garmin.com/app/activity/25213184629)
+Enregistrements : [Fichier GPX](taiwan-trip/data/raw/08-zhiben-dawu.gpx) · [Fichier TCX](taiwan-trip/data/raw/08-zhiben-dawu.tcx) · [Garmin](https://connect.garmin.com/app/activity/25213184629) · [Fichier FIT](taiwan-trip/data/raw/08-zhiben-dawu.fit)
 
 <a id="day-6"></a>
 
@@ -85,4 +85,4 @@ Enregistrements : [Fichier GPX](taiwan-trip/data/raw/08-zhiben-dawu.gpx) · [Fic
 
 Dernière étape jusqu'à Kaohsiung, métro jusqu'à l'hôtel.
 
-Enregistrements : [Fichier GPX](taiwan-trip/data/raw/10-fangliao-kaohsiung.gpx) · [Fichier TCX](taiwan-trip/data/raw/10-fangliao-kaohsiung.tcx) · [Garmin](https://connect.garmin.com/app/activity/25221336012)
+Enregistrements : [Fichier GPX](taiwan-trip/data/raw/10-fangliao-kaohsiung.gpx) · [Fichier TCX](taiwan-trip/data/raw/10-fangliao-kaohsiung.tcx) · [Garmin](https://connect.garmin.com/app/activity/25221336012) · [Fichier FIT](taiwan-trip/data/raw/10-fangliao-kaohsiung.fit)
