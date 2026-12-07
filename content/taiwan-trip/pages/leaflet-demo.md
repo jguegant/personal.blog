@@ -35,8 +35,7 @@ days; each day is described in its own section below the map.
 <link rel="stylesheet" href="{static}/third-party/leaflet/leaflet.css"/>
 <link rel="stylesheet" href="{static}/taiwan-trip/scripts/map.css"/>
 <script src="{static}/third-party/leaflet/leaflet.js"></script>
-<script src="{static}/taiwan-trip/scripts/stats.js"></script>
-<script src="{static}/taiwan-trip/scripts/leaflet-map.js"></script>
+<script type="module" src="{static}/taiwan-trip/scripts/leaflet-map.js"></script>
 
 <a id="day-1"></a>
 
@@ -46,7 +45,7 @@ Subway across Taipei in the morning, then biking out to Gongliao.
 
 Recordings: [GPX file](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · [TCX file](taiwan-trip/data/raw/01-taipei-gongliao.tcx) · [Garmin](https://connect.garmin.com/app/activity/25170365217) · [FIT file](taiwan-trip/data/raw/01-taipei-gongliao.fit)
 
-Hotel: [maps link](https://maps.app.goo.gl/ocVcYtRyQ9vDQ7Cu8)
+Accommodation: [maps link](https://maps.app.goo.gl/ocVcYtRyQ9vDQ7Cu8)
 
 <a id="day-2"></a>
 

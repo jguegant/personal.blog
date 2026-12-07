@@ -37,8 +37,7 @@ dans sa propre section sous la carte.
 <link rel="stylesheet" href="{static}/third-party/leaflet/leaflet.css"/>
 <link rel="stylesheet" href="{static}/taiwan-trip/scripts/map.css"/>
 <script src="{static}/third-party/leaflet/leaflet.js"></script>
-<script src="{static}/taiwan-trip/scripts/stats.js"></script>
-<script src="{static}/taiwan-trip/scripts/leaflet-map.js"></script>
+<script type="module" src="{static}/taiwan-trip/scripts/leaflet-map.js"></script>
 
 <a id="day-1"></a>
 
@@ -48,7 +47,7 @@ Métro à travers Taipei le matin, puis vélo jusqu'à Gongliao.
 
 Enregistrements : [Fichier GPX](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · [Fichier TCX](taiwan-trip/data/raw/01-taipei-gongliao.tcx) · [Garmin](https://connect.garmin.com/app/activity/25170365217) · [Fichier FIT](taiwan-trip/data/raw/01-taipei-gongliao.fit)
 
-Hôtel : [lien maps](https://maps.app.goo.gl/ocVcYtRyQ9vDQ7Cu8)
+Hébergement : [lien maps](https://maps.app.goo.gl/ocVcYtRyQ9vDQ7Cu8)
 
 <a id="day-2"></a>
 

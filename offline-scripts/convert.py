@@ -16,6 +16,7 @@ Run with the blog venv python (fitparse is required for FIT stats):
 import json
 import math
 import os
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
@@ -132,6 +133,27 @@ def haversine_km(coords, times):
     return dist / 1000, gain, loss, dur, moving_s
 
 
+def resolve_accommodation(url):
+    """Resolve a Google Maps share link to (name, lat, lon) via the redirect target
+    /place/<name>/@<lat>,<lon>,..."""
+    import subprocess
+    try:
+        out = subprocess.run(['curl', '-sI', '--max-time', '15', url],
+                             capture_output=True, text=True, timeout=20).stdout
+        loc = next((l.split(':', 1)[1].strip() for l in out.splitlines()
+                    if l.lower().startswith('location:')), '')
+    except Exception as e:
+        print(f'  accommodation resolve failed for {url}: {e}')
+        return None
+    m = re.search(r'/place/([^/@]+)/@(-?\d+\.?\d*),(-?\d+\.?\d*)', loc)
+    if not m:
+        print(f'  accommodation resolve: no coords in {loc[:120]}')
+        return None
+    from urllib.parse import unquote_plus
+    return {'accommodation_name': unquote_plus(m.group(1)).replace('+', ' '),
+            'accommodation_lat': float(m.group(2)), 'accommodation_lon': float(m.group(3))}
+
+
 def main():
     os.makedirs(GEOJSON, exist_ok=True)
     manifest_path = os.path.join(DATA, 'days.json')
@@ -139,6 +161,17 @@ def main():
     doc = json.load(open(manifest_path))
     days = doc['days']
     start_date = doc.get('start_date')
+    for day in days:
+        h = day.get('accommodation')
+        url = h.get('link') if isinstance(h, dict) else h
+        if url and not day.get('accommodation_lat'):
+            info = resolve_accommodation(url)
+            if info:
+                if isinstance(h, dict):
+                    h.update(info)
+                else:
+                    day['accommodation'] = {'link': h, **info}
+                print(f"resolved {day['id']} hotel: {info['accommodation_name']} @ {info['accommodation_lat']},{info['accommodation_lon']}")
 
     tot = {}
     for day in days:
@@ -154,6 +187,8 @@ def main():
                 feat['properties'].setdefault('mode', leg['mode'])
             else:
                 raise FileNotFoundError(f'no source for leg {base}: {gpx_path} / {existing}')
+            if leg.get('name'):
+                feat['properties']['name'] = leg['name']  # override GPX name
             km, gain, loss, dur, moving_s = haversine_km(
                 feat['geometry']['coordinates'], feat['properties']['times'])
             leg['km'] = round(km, 1)
