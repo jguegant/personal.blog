@@ -59,7 +59,7 @@ SITEMAP = {
 }
 
 # Static folders.
-STATIC_PATHS = ['images',]
+STATIC_PATHS = ['images', 'third-party', 'taiwan-trip/data', 'taiwan-trip/scripts']
 
 # Copyright License.
 CC_LICENSE = {

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="Google Maps (via maps.app.goo.gl/kZ1ShFSjRBwLSgYz7) (road route via OSRM/OpenStreetMap)" version="1.1"
+  xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd"
+  xmlns="http://www.topografix.com/GPX/1/1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <metadata>
+    <name>Taipei city route</name>
+    <desc>Road route, 5627 m, ~8 min (OSRM driving)</desc>
+    <time>2026-12-07T04:42:27Z</time>
+  </metadata>
+  <wpt lat="25.049831" lon="121.5775002">
+    <name>Songshan, No. 105, Section 4, Bade Rd, Songshan District, Taipei City 105</name>
+  </wpt>
+  <wpt lat="25.0519821" lon="121.5330819">
+    <name>Songjiang Nanjing, No. 126, Sec. 2, Zhongshan District, Taipei City 104</name>
+  </wpt>
+  <trk>
+    <name>Taipei city route</name>
+    <type>driving</type>
+    <trkseg>
+      <trkpt lat="25.05" lon="121.577497"/>
+      <trkpt lat="25.050001" lon="121.577598"/>
+      <trkpt lat="25.050005" lon="121.577714"/>
+      <trkpt lat="25.049905" lon="121.577715"/>
+      <trkpt lat="25.04959" lon="121.577716"/>
+      <trkpt lat="25.04952" lon="121.577715"/>
+      <trkpt lat="25.049443" lon="121.577716"/>
+      <trkpt lat="25.048991" lon="121.577709"/>
+      <trkpt lat="25.048921" lon="121.577711"/>
+      <trkpt lat="25.048813" lon="121.577716"/>
+      <trkpt lat="25.048639" lon="121.577719"/>
+      <trkpt lat="25.048177" lon="121.577737"/>
+      <trkpt lat="25.048079" lon="121.577739"/>
+      <trkpt lat="25.048068" lon="121.577741"/>
+      <trkpt lat="25.048075" lon="121.577632"/>
+      <trkpt lat="25.048087" lon="121.57744"/>
+      <trkpt lat="25.048169" lon="121.577082"/>
+      <trkpt lat="25.048361" lon="121.576416"/>
+      <trkpt lat="25.048422" lon="121.576206"/>
+      <trkpt lat="25.048486" lon="121.575986"/>
+      <trkpt lat="25.048524" lon="121.575851"/>
+      <trkpt lat="25.048529" lon="121.575837"/>
+      <trkpt lat="25.048597" lon="121.575537"/>
+      <trkpt lat="25.048606" lon="121.575344"/>
+      <trkpt lat="25.048567" lon="121.575129"/>
+      <trkpt lat="25.048461" lon="121.574869"/>
+      <trkpt lat="25.048198" lon="121.574394"/>
+      <trkpt lat="25.048183" lon="121.574368"/>
+      <trkpt lat="25.048107" lon="121.574231"/>
+      <trkpt lat="25.047267" lon="121.572716"/>
+      <trkpt lat="25.047022" lon="121.572272"/>
+      <trkpt lat="25.046956" lon="121.572148"/>
+      <trkpt lat="25.046908" lon="121.572056"/>
+      <trkpt lat="25.04665" lon="121.571595"/>
+      <trkpt lat="25.046587" lon="121.571494"/>
+      <trkpt lat="25.046381" lon="121.571221"/>
+      <trkpt lat="25.046209" lon="121.570987"/>
+      <trkpt lat="25.046006" lon="121.570725"/>
+      <trkpt lat="25.04583" lon="121.570502"/>
+      <trkpt lat="25.045705" lon="121.570355"/>
+      <trkpt lat="25.045709" lon="121.570179"/>
+      <trkpt lat="25.045746" lon="121.568919"/>
+      <trkpt lat="25.045755" lon="121.568853"/>
+      <trkpt lat="25.045704" lon="121.568748"/>
+      <trkpt lat="25.045707" lon="121.568638"/>
+      <trkpt lat="25.045727" lon="121.567798"/>
+      <trkpt lat="25.045732" lon="121.567555"/>
+      <trkpt lat="25.045727" lon="121.567479"/>
+      <trkpt lat="25.045721" lon="121.567394"/>
+      <trkpt lat="25.045711" lon="121.567326"/>
+      <trkpt lat="25.045686" lon="121.567237"/>
+      <trkpt lat="25.04567" lon="121.56718"/>
+      <trkpt lat="25.045651" lon="121.567113"/>
+      <trkpt lat="25.045627" lon="121.56704"/>
+      <trkpt lat="25.045602" lon="121.566966"/>
+      <trkpt lat="25.045133" lon="121.565734"/>
+      <trkpt lat="25.045088" lon="121.565571"/>
+      <trkpt lat="25.044961" lon="121.565227"/>
+      <trkpt lat="25.044904" lon="121.565032"/>
+      <trkpt lat="25.044854" lon="121.564847"/>
+      <trkpt lat="25.044829" lon="121.564707"/>
+      <trkpt lat="25.044844" lon="121.564569"/>
+      <trkpt lat="25.044834" lon="121.564435"/>
+      <trkpt lat="25.044835" lon="121.564301"/>
+      <trkpt lat="25.044854" lon="121.564"/>
+      <trkpt lat="25.044899" lon="121.563706"/>
+      <trkpt lat="25.044958" lon="121.563364"/>
+      <trkpt lat="25.045058" lon="121.562788"/>
+      <trkpt lat="25.045146" lon="121.562241"/>
+      <trkpt lat="25.045204" lon="121.56164"/>
+      <trkpt lat="25.045233" lon="121.560996"/>
+      <trkpt lat="25.045265" lon="121.558998"/>
+      <trkpt lat="25.045254" lon="121.558511"/>
+      <trkpt lat="25.045205" lon="121.558135"/>
+      <trkpt lat="25.045168" lon="121.557845"/>
+      <trkpt lat="25.045105" lon="121.557412"/>
+      <trkpt lat="25.04476" lon="121.55566"/>
+      <trkpt lat="25.044641" lon="121.555024"/>
+      <trkpt lat="25.044635" lon="121.554989"/>
+      <trkpt lat="25.044544" lon="121.554455"/>
+      <trkpt lat="25.044496" lon="121.553973"/>
+      <trkpt lat="25.044466" lon="121.553458"/>
+      <trkpt lat="25.044486" lon="121.552986"/>
+      <trkpt lat="25.044525" lon="121.552471"/>
+      <trkpt lat="25.044583" lon="121.551784"/>
+      <trkpt lat="25.044856" lon="121.549571"/>
+      <trkpt lat="25.045099" lon="121.547305"/>
+      <trkpt lat="25.045151" lon="121.546838"/>
+      <trkpt lat="25.045159" lon="121.546465"/>
+      <trkpt lat="25.045156" lon="121.54609"/>
+      <trkpt lat="25.045081" lon="121.545443"/>
+      <trkpt lat="25.044757" lon="121.542339"/>
+      <trkpt lat="25.044596" lon="121.541401"/>
+      <trkpt lat="25.044589" lon="121.541143"/>
+      <trkpt lat="25.044588" lon="121.5408"/>
+      <trkpt lat="25.044596" lon="121.540456"/>
+      <trkpt lat="25.044597" lon="121.540393"/>
+      <trkpt lat="25.044613" lon="121.539984"/>
+      <trkpt lat="25.044661" lon="121.538918"/>
+      <trkpt lat="25.044726" lon="121.537871"/>
+      <trkpt lat="25.044809" lon="121.537695"/>
+      <trkpt lat="25.04484" lon="121.536971"/>
+      <trkpt lat="25.044843" lon="121.536911"/>
+      <trkpt lat="25.044874" lon="121.536364"/>
+      <trkpt lat="25.044878" lon="121.536273"/>
+      <trkpt lat="25.044889" lon="121.536041"/>
+      <trkpt lat="25.04491" lon="121.535711"/>
+      <trkpt lat="25.044939" lon="121.535459"/>
+      <trkpt lat="25.045015" lon="121.534927"/>
+      <trkpt lat="25.045039" lon="121.534767"/>
+      <trkpt lat="25.045061" lon="121.534634"/>
+      <trkpt lat="25.045088" lon="121.534537"/>
+      <trkpt lat="25.045205" lon="121.534069"/>
+      <trkpt lat="25.045483" lon="121.533112"/>
+      <trkpt lat="25.045516" lon="121.532996"/>
+      <trkpt lat="25.045574" lon="121.532996"/>
+      <trkpt lat="25.045756" lon="121.533"/>
+      <trkpt lat="25.045846" lon="121.532981"/>
+      <trkpt lat="25.045955" lon="121.532985"/>
+      <trkpt lat="25.047031" lon="121.533011"/>
+      <trkpt lat="25.047099" lon="121.533014"/>
+      <trkpt lat="25.047193" lon="121.533018"/>
+      <trkpt lat="25.047564" lon="121.533025"/>
+      <trkpt lat="25.047638" lon="121.533039"/>
+      <trkpt lat="25.047945" lon="121.533052"/>
+      <trkpt lat="25.048334" lon="121.533059"/>
+      <trkpt lat="25.048459" lon="121.53304"/>
+      <trkpt lat="25.048574" lon="121.533038"/>
+      <trkpt lat="25.048974" lon="121.533049"/>
+      <trkpt lat="25.049201" lon="121.533054"/>
+      <trkpt lat="25.049369" lon="121.533055"/>
+      <trkpt lat="25.049509" lon="121.533058"/>
+      <trkpt lat="25.049764" lon="121.533062"/>
+      <trkpt lat="25.050124" lon="121.533071"/>
+      <trkpt lat="25.050199" lon="121.533068"/>
+      <trkpt lat="25.050272" lon="121.533065"/>
+      <trkpt lat="25.050641" lon="121.533068"/>
+      <trkpt lat="25.050933" lon="121.533065"/>
+      <trkpt lat="25.050995" lon="121.533082"/>
+      <trkpt lat="25.051356" lon="121.533082"/>
+      <trkpt lat="25.051844" lon="121.533089"/>
+      <trkpt lat="25.051948" lon="121.533076"/>
+      <trkpt lat="25.051982" lon="121.533076"/>
+    </trkseg>
+  </trk>
+</gpx>
