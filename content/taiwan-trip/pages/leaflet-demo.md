@@ -46,6 +46,8 @@ Subway across Taipei in the morning, then biking out to Gongliao.
 
 Recordings: [GPX file](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · [TCX file](taiwan-trip/data/raw/01-taipei-gongliao.tcx) · [Garmin](https://connect.garmin.com/app/activity/25170365217) · [FIT file](taiwan-trip/data/raw/01-taipei-gongliao.fit)
 
+Hotel: [maps link](https://maps.app.goo.gl/ocVcYtRyQ9vDQ7Cu8)
+
 <a id="day-2"></a>
 
 ## Day 2 — Gongliao → Luodong → Hualien

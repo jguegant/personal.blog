@@ -9,16 +9,13 @@ Outputs (into content/taiwan-trip/data/):
   days.json                            manifest, enriched with per-leg stats + fit links
   geojson/<leg>.geojson                one Feature per leg (mode, name, garmin, times, stats)
 
-Bootstrap: if days.json is missing, it is created from days-layout.md next to
-this script (GPX:/TCX:/FIT:/Garmin: entries). Run with the blog venv python
-(fitparse is required for FIT moving-time stats):
+Run with the blog venv python (fitparse is required for FIT stats):
 
-  ../../.venv/bin/python convert.py
+  ../.venv/bin/python convert.py
 """
 import json
 import math
 import os
-import re
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
@@ -34,29 +31,6 @@ try:
     import fitparse
 except ImportError:
     fitparse = None
-
-
-def parse_layout(path):
-    days, cur_day, cur_leg = [], None, None
-    with open(path) as f:
-        for line in f:
-            line = line.rstrip('\n')
-            m = re.match(r'#\s*Day\s+(\d+)(?:\s*\(([^)]*)\))?\s*:?\s*$', line)
-            if m:
-                cur_day = {'n': int(m.group(1)), 'date': m.group(2) or '', 'legs': []}
-                days.append(cur_day)
-                cur_leg = None
-                continue
-            m = re.match(r'##\s*(\w+)\s*:?\s*$', line)
-            if m and cur_day is not None:
-                cur_leg = {'mode': m.group(1).lower(), 'gpx': None, 'tcx': None, 'fit': None, 'garmin': None}
-                cur_day['legs'].append(cur_leg)
-                continue
-            for key in ('GPX', 'TCX', 'FIT', 'Garmin'):
-                m = re.match(r'-\s*' + key + r':\s*(\S+)', line)
-                if m and cur_leg is not None:
-                    cur_leg[key.lower() if key != 'Garmin' else 'garmin'] = m.group(1)
-    return days
 
 
 def gpx_to_feature(path, mode, garmin):
@@ -161,19 +135,10 @@ def haversine_km(coords, times):
 def main():
     os.makedirs(GEOJSON, exist_ok=True)
     manifest_path = os.path.join(DATA, 'days.json')
-    layout = os.path.join(HERE, 'days-layout.md')
-    if os.path.exists(manifest_path):
-        doc = json.load(open(manifest_path))
-        days = doc['days']
-        start_date = doc.get('start_date')
-    else:
-        assert os.path.exists(layout), 'need days.json or days-layout.md'
-        raw_days = parse_layout(layout)
-        start_date = next((d['date'] for d in raw_days if d['date']), None)
-        days = [{'id': f'day-{d["n"]}', 'n': d['n'],
-                 'legs': [{'file': os.path.splitext(l['gpx'])[0], 'mode': l['mode'], 'garmin': l['garmin'],
-                           'gpx': l['gpx'], 'tcx': l['tcx'], 'fit': l.get('fit')} for l in d['legs'] if l['gpx']]}
-                for d in raw_days]
+    assert os.path.exists(manifest_path), f'manifest not found: {manifest_path}'
+    doc = json.load(open(manifest_path))
+    days = doc['days']
+    start_date = doc.get('start_date')
 
     tot = {}
     for day in days:

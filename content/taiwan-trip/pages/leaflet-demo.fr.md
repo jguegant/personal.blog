@@ -48,6 +48,8 @@ Métro à travers Taipei le matin, puis vélo jusqu'à Gongliao.
 
 Enregistrements : [Fichier GPX](taiwan-trip/data/raw/01-taipei-gongliao.gpx) · [Fichier TCX](taiwan-trip/data/raw/01-taipei-gongliao.tcx) · [Garmin](https://connect.garmin.com/app/activity/25170365217) · [Fichier FIT](taiwan-trip/data/raw/01-taipei-gongliao.fit)
 
+Hôtel : [lien maps](https://maps.app.goo.gl/ocVcYtRyQ9vDQ7Cu8)
+
 <a id="day-2"></a>
 
 ## Jour 2 — Gongliao → Luodong → Hualien
