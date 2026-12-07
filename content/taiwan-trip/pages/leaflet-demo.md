@@ -59,7 +59,7 @@ Recordings: [GPX file](taiwan-trip/data/raw/02-gongliao-luodong.gpx) · [TCX fil
 
 Ride along the east coast.
 
-Recordings: [GPX file](taiwan-trip/data/raw/04-hualien-changbin.gpx) · [TCX file](taiwan-trip/data/raw/04-hualien-changbin.tcx)
+Recordings: [GPX file](taiwan-trip/data/raw/04-hualien-changbin.gpx) · [TCX file](taiwan-trip/data/raw/04-hualien-changbin.tcx) · [Garmin](https://connect.garmin.com/app/activity/25193031300)
 
 <a id="day-4"></a>
 

@@ -61,7 +61,7 @@ Enregistrements : [Fichier GPX](taiwan-trip/data/raw/02-gongliao-luodong.gpx) ·
 
 Étape le long de la côte est.
 
-Enregistrements : [Fichier GPX](taiwan-trip/data/raw/04-hualien-changbin.gpx) · [Fichier TCX](taiwan-trip/data/raw/04-hualien-changbin.tcx)
+Enregistrements : [Fichier GPX](taiwan-trip/data/raw/04-hualien-changbin.gpx) · [Fichier TCX](taiwan-trip/data/raw/04-hualien-changbin.tcx) · [Garmin](https://connect.garmin.com/app/activity/25193031300)
 
 <a id="day-4"></a>
 

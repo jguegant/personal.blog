@@ -23,6 +23,7 @@
 ## Bike:
 - GPX: 04-hualien-changbin.gpx
 - TCX: 04-hualien-changbin.tcx
+- Garmin: https://connect.garmin.com/app/activity/25193031300
 
 # Day 4:
 
